@@ -1,8 +1,8 @@
-# Meeting Kanban: Concept 1 hi-fi
+# Consilium: Concept 1 hi-fi
 
 The hi-fi prototype from a university HCI group design project: a meeting is recorded or a transcript is uploaded, cards are drafted for whoever said they would do something, and each owner confirms their own cards on a shared Kanban board. It was built with AI, following the design decisions the group made.
 
-A working web app for the Concept 1 hi-fi. It runs on a laptop in a browser. No accounts, no internet, no installs beyond Python (or none at all, see below).
+A working web app for the Concept 1 hi-fi. The product is called Consilium; it was called Meeting Kanban during the build. It runs on a laptop in a browser. No accounts, no internet, no installs beyond Python (or none at all, see below).
 
 ## Run it
 
@@ -39,11 +39,11 @@ Use the **Viewing as** menu (top right) to switch member. **Next day** and **Res
 
 ## Switches (decisions not made yet)
 
-All three are one line each at the top of `data.js`:
+All three are one line each at the top of `data.js`. The name is now decided; the other two are not:
 
 | Switch | Default | Other setting |
 |---|---|---|
-| `APP_NAME` | `"Meeting Kanban"` | Any name; it changes the header, the browser tab and every place the app names itself. |
+| `APP_NAME` | `"Consilium"` (decided 3 Dec) | Any name; it changes the header, the browser tab and every place the app names itself. |
 | `SWITCHES.checkRule` | `"priority"`: High cards get the evidence check; the per-card setting stays hidden. | `"flag"`: each card has a "Check when done" setting, shown and changeable on Your cards and in Edit. It starts on for cards that produce a piece of work. Priority then only orders the board. |
 | `SWITCHES.takeNeedsOwner` | `false`: nobody can take a "Needs an owner" card. | `true`: the card shows an "I'll take it" button. |
 
@@ -65,7 +65,7 @@ Planted mis-hearing: Member A said "next Thursday"; the transcript heard "next T
 
 ## Not built yet
 
-Everything decided for the hi-fi is now built. Left out on purpose: phone layout (Q3), consent and setup screens (Q14). Not decided, so only behind switches: which cards get the check, how someone takes a "Needs an owner" card, and the product name.
+Everything decided for the hi-fi is now built. Left out on purpose: phone layout (Q3), consent and setup screens (Q14). Not decided, so only behind switches: which cards get the check, and how someone takes a "Needs an owner" card.
 
 ## Files
 

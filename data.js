@@ -9,7 +9,7 @@
 
 /* The product name, in one place. It drives the header, the browser tab and
    every other place the app names itself. Not decided yet: change it here. */
-var APP_NAME = "Meeting Kanban";
+var APP_NAME = "Consilium";
 
 window.DEMO = {
   APP_NAME: APP_NAME,

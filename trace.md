@@ -8,7 +8,7 @@ Requirements (slide 89): 1.1 store each task's progress; 1.2 assign people to ta
 
 | Element | Traces to |
 |---|---|
-| Product name "Meeting Kanban", from one constant (`APP_NAME`) | s99 (concept name); the name is not decided, so it is one line to change |
+| Product name "Consilium", from one constant (`APP_NAME`) | The author's decision of 3 Dec (the concept was called Meeting Kanban on s99 and during the build); one line to change |
 | Team name "Library study-space survey" | Placeholder content: the brief for the build asks for an invented team (no requirement behind it) |
 | "Board" tab | Q2 (screen 1) |
 | "Your cards" tab with a count of cards waiting for you | Q2 (screen 3); 1.7 (each member sees what waits for them) |

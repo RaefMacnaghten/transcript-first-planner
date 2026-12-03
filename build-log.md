@@ -61,3 +61,9 @@ Design choices made while building, each tied to a decision:
 - Pressing Next day before the meeting was in put Meeting 3 on the wrong day. Next day now appears only once the meeting is in.
 - Typing the Mark done address for a card that needs no check opened the evidence page. It now shows the card. The tab title follows the page actually shown.
 - Small fixes: the chip says "Waiting" (not "Waiting 24 hours", which went wrong after two days); Change history rows are even; a card is highlighted on the board only just after you confirm it.
+
+## 3 Dec 2026: the name
+
+**Asked for.** Rename the product to Consilium. Until now it was called Meeting Kanban, the concept name on slide 99.
+
+**What came out.** One line changed in `data.js` (`APP_NAME`), which renames the header, the browser tab and every place the app names itself. The README title, trace table and decision record (open point 12) follow. The other two switches were left as they were, since they are not decided.
