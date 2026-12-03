@@ -34,3 +34,30 @@ Design choices made while building, each tied to a decision:
 - The recording clock ran ahead of the transcript's times. It now follows them.
 - After uploading, Back showed the wrong screen; a description could not be cleared; the Record screen did not say how to record again. All fixed.
 - The decision record gained two open points (same testers meet the same tasks; how one laptop microphone names speakers) and corrected open points 1 and 4. The trace table gained rows for messages, dialogs, counts and indicators, and five rows were made accurate.
+
+## 2 Dec 2026: the remaining features
+
+**Asked for.** Complete the features the group decided on but put off on 1 Dec, still built with AI from the group's decisions: the read-only Change history page (Q8), Mark done with the evidence check (Q9), and the private reminder with "Waiting for (owner)" and a "Next day" button (Q12). For the check, testers should see both results: one card "Looks done", another "This part seems missing", which they can fix or override. Three things are not decided, so each is one line to change and not decided in the code: the product name, which cards get the check (High priority as recorded, or a per-card setting), and how someone takes a "Needs an owner" card.
+
+**What came out.**
+- Mark done on the card, for the owner only. A checked card opens a Mark done page: add a link or a file, press Check it, and a scripted result appears. Member A's "Write the user test task sheet" (a new card from Meeting 2) is the one where a part seems missing; adding more evidence then gives "Looks done". Every other checked card gets "Looks done". Cards that are not checked get a one-tap Done.
+- Marking done anyway shows "Done (check overridden)" on the board, on the card and in Change history.
+- A private reminder, shown only to the owner, on Your cards and the Board, with the deadline. "Next day" (in the Viewing as menu, next to Reset) moves the demo on 24 hours; cards still not confirmed then show on the board as "Waiting for (owner)", and that is recorded as a change.
+- Change history: every change to every card, newest first, with its source (Meeting N, By hand, 24 hours passed) and who. No buttons.
+- `data.js` now starts with `APP_NAME` and a `SWITCHES` block (`checkRule`, `takeNeedsOwner`), and marks which cards produce a piece of work.
+
+**What we changed after checking it in a browser, and why.**
+- With one waiting card the reminder said "These cards have waited". It now says "This card has".
+- While adding more evidence, the "seems missing" message disappeared, so you could forget what to add. It now stays on screen.
+- The "Check when done" checkbox in Edit touched its label. Spaced.
+
+**What we changed after an independent review, and why.** A reviewer who did not build it checked the new features against the decision record. One must-fix, which we fixed with the rest:
+- Restoring an older version and then the "done" version showed plain "Done", losing "(check overridden)". Each version now keeps whether the check was overridden, so Restore brings it back too.
+- You could add evidence a second time while it was still "Checking" and skip the "seems missing" result. The form now hides while checking.
+- Change history showed everyone's unconfirmed drafts to every member, although drafts are private until confirmed. Other people's drafts now appear there only once they show on the board as Waiting.
+- Keyboard focus fell to the top of the page after Mark done, a check result, one-tap Done, I'll take it and Yes. Focus now goes to the page title or to the result's first button, and the result is announced to screen readers.
+- The "Check when done" checkbox on Your cards had no name for screen readers. Named.
+- Reloading during "Checking" lost the evidence. The result is now saved straight away.
+- Pressing Next day before the meeting was in put Meeting 3 on the wrong day. Next day now appears only once the meeting is in.
+- Typing the Mark done address for a card that needs no check opened the evidence page. It now shows the card. The tab title follows the page actually shown.
+- Small fixes: the chip says "Waiting" (not "Waiting 24 hours", which went wrong after two days); Change history rows are even; a card is highlighted on the board only just after you confirm it.

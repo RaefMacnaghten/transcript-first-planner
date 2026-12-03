@@ -8,14 +8,16 @@ Requirements (slide 89): 1.1 store each task's progress; 1.2 assign people to ta
 
 | Element | Traces to |
 |---|---|
-| Product name "Meeting Kanban" | s99 (concept name) |
+| Product name "Meeting Kanban", from one constant (`APP_NAME`) | s99 (concept name); the name is not decided, so it is one line to change |
 | Team name "Library study-space survey" | Placeholder content: the brief for the build asks for an invented team (no requirement behind it) |
 | "Board" tab | Q2 (screen 1) |
 | "Your cards" tab with a count of cards waiting for you | Q2 (screen 3); 1.7 (each member sees what waits for them) |
+| "Change history" tab | Q8 (a separate read-only Change history page); s88 (teammates) "make the version control page more obvious" |
 | "Record transcript" button, always visible | Q1; s94 and s88 "rename to Record transcript"; 1.6 |
 | Button turns red with "Recording" and a running time while a meeting records | 1.6; Q6 (makes clear what is happening) |
 | "Viewing as" menu to switch member | Q13 (owner-only Edit needs a way to switch person); Q2 and Q4 (log-in is faked) |
 | "Reset demo" inside that menu | Q4 (same start for every tester) |
+| "Demo time" and "Next day (skip 24 hours)" inside that menu | Q12 and Q2 ("a Next day button in the demo": time passing is faked) |
 | Plain page title on each screen | Q6 |
 
 ## Screen 1: Board
@@ -107,6 +109,48 @@ Requirements (slide 89): 1.1 store each task's progress; 1.2 assign people to ta
 | "Delete card" with confirm | Q11 option c |
 | Only the owner can open it, even by typing the address | Q13 |
 
+## Screen 5: Mark done (with the evidence check)
+
+| Element | Traces to |
+|---|---|
+| "Mark done" button on the card, for the owner only | Q9; 1.1; Q13 (owner only) |
+| One-tap Done for cards that are not checked (Medium and Low by default) | Q9 option a ("Medium and Low get a one-tap Done"); s87 "chased by an app" |
+| Mark done screen: title, "What the card asks for", evidence added so far | Q6; 1.4 (the check uses the card's own description) |
+| Add evidence: a link, or choose a file | Q9; lo-fi screen 5 |
+| "Checking" step | Q6 (shows something is happening) |
+| "Looks done" with the reason, and Mark done | Q9; the author's answer of 2 Dec (one card gets "Looks done") |
+| "This part seems missing: ..." with Add more evidence or Mark done anyway | Q9; s88 "if task checker overridden, mark a task so"; the author's answer of 2 Dec (fix or override) |
+| "Done (check overridden)" on the board, the card and in Change history | Q9 option a; s88 |
+| Evidence and check result shown on the done card | 1.4; 1.1 |
+| Which cards are checked: High priority (default) or a per-card "Check when done" setting (switch) | Q9 as recorded; the author questioned priority as the test on 2 Dec, so the rule is a switch (`checkRule`) |
+| "Check when done" setting on Your cards and in Edit, with its suggestion (only under the "flag" switch) | As above; s88 "easy and medium tasks should not have the checker" (about size, not priority) |
+| Edit's Stage list has no Done for open cards, with a hint to use Mark done | Q9 (Done goes through the check) |
+
+## Private reminder and Waiting for (Q12)
+
+| Element | Traces to |
+|---|---|
+| "Only you see this" reminder on Your cards and the Board, shown only to the owner with cards to confirm, with the deadline | Q12 option b (private reminder first); s81 Must "steps in unprompted"; 1.7 |
+| After 24 hours: the card shows on the board as "Waiting for (owner)", dashed | Q12 option b; lo-fi screen 1 |
+| The reminder changes to say the cards now show on the board | Q12 |
+| A waiting card can be opened; its owner sees "Confirm in Your cards" | Q12; Q13 (only the owner confirms) |
+| History line "Not confirmed after 24 hours ...", source "24 hours passed" | Q8 (every change is recorded); 1.1 |
+
+## Screen 6: Change history
+
+| Element | Traces to |
+|---|---|
+| Title "Change history", count of changes | Q6; Q8 |
+| Table: when, card, what changed, source (Meeting N, By hand, 24 hours passed), who | Q8 option a; lo-fi screen 6 (which meeting, who); s94 "undo on every row ... confusing" |
+| No buttons on the page; card titles link to the card, where the owner can Edit and Restore | Q8 option a ("read-only, no buttons"); Q13 |
+| Deleted cards and drafts still listed, marked | Q8 (every change); 1.1 |
+
+## "I'll take it" (switch, off by default)
+
+| Element | Traces to |
+|---|---|
+| "I'll take it" on a "Needs an owner" card, only when `takeNeedsOwner` is true | Q11 left this open (decision record open point 2); built ready, not switched on |
+
 ## Shared across screens
 
 | Element | Traces to |
@@ -120,10 +164,8 @@ Requirements (slide 89): 1.1 store each task's progress; 1.2 assign people to ta
 
 | Not on screen | Why |
 |---|---|
-| Mark done check, "Done (check overridden)" | Q9, built tomorrow (Q2) |
-| Private reminder, "Waiting for (owner)", "Next day" button | Q12, built tomorrow (Q2) |
-| Read-only "Change history" page | Q8, built tomorrow (Q2) |
-| Moving a card to Done in Edit | Done goes through the Mark done check (Q9), not built yet |
+| Moving an open card to Done in Edit | Done goes through Mark done (Q9) |
+| A reminder by email or phone | Laptop browser only (Q3); the reminder is shown in the app |
 | Consent and setup screens | Q14 |
 | Phone layout | Q3 |
 | Owner notes | Q6 |
