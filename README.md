@@ -19,7 +19,7 @@ Then open <http://localhost:8000> in Chrome, Edge or Firefox. On Windows, use `p
 ## What you can do
 
 1. **Board.** Cards from earlier meetings, by stage and priority, with the owner's name large.
-2. **Record transcript.** Press it and a scripted meeting plays in (about 30 seconds). The transcript and the cards being drafted appear live. Press "Stop and make cards". The small "Upload a transcript" link is the other way in.
+2. **Record transcript.** Press it and a scripted 18-minute meeting plays in, sped up to under 40 seconds. The transcript and the cards being drafted appear live. Press "Stop and make cards". The small "Upload a transcript" link is the other way in.
 3. **Your cards.** As Member A you get four drafts. Each asks "Assigned to you from this meeting. Will you do it?" with Yes / Edit / Follow up. One has a mis-heard date to fix. One is a joke to delete (inside Edit). One is not yours: Follow up puts it on the board as "Needs an owner".
 4. **Card.** Open any card from the board. The owner sees one Edit button. Inside Edit: change the card, see past versions, and Restore one. Other members see no Edit button.
 5. **Mark done.** The owner sees Mark done on their card. A checked card (High priority, by default) asks for evidence, a link or a file, and checks it against the card's description. The result is either "Looks done" or "This part seems missing: ...", with Add more evidence or Mark done anyway. Marking done anyway shows "Done (check overridden)". Other cards get a one-tap Done.
@@ -53,7 +53,7 @@ Which cards "produce a piece of work" (`producesWork: true` in `data.js`): cards
 
 | Real (works) | Scripted (the same for every tester) |
 |---|---|
-| All screens, buttons, editing, versions and Restore, Follow up, Delete, Mark done, who may edit, the reminder, Change history | The meeting: who said what (`data.js`) |
+| All screens, buttons, editing, versions and Restore, Follow up, Delete, Mark done, who may edit, the reminder, Change history | The meeting: who said what (`data.js`), 43 lines. Like a real meeting, most of it (29 lines) is talk that makes no card: a recap, a decision, a suggestion nobody takes up, asides. |
 | Saving between page reloads (in this browser only). Reloading during a recording starts that meeting again. | The cards drafted from it, their owners, priorities and reasons |
 | Switching member with "Viewing as" | Log-in (there is none) |
 | Upload: pasting text or choosing a file | Whatever you upload, the cards come from the scripted meeting |

@@ -67,3 +67,15 @@ Design choices made while building, each tied to a decision:
 **Asked for.** Rename the product to Consilium. Until now it was called Meeting Kanban, the concept name on slide 99.
 
 **What came out.** One line changed in `data.js` (`APP_NAME`), which renames the header, the browser tab and every place the app names itself. The README title, trace table and decision record (open point 12) follow. The other two switches were left as they were, since they are not decided.
+
+## 3 Dec 2026: a richer example meeting
+
+**Asked for.** At the author's request, enrich the example transcript so it reads like a real student project meeting: still invented, about 35 to 45 lines, most of them making no card, with the planted mis-hearing kept.
+
+**What came out.** Meeting 3 grew from 14 lines to 43, running 14:20 to 14:38. It opens with a recap of last week, settles a decision that is not a task (the survey closes on Friday), has a suggestion nobody takes up (a focus group), a line that trails off, an aside about the shared folder, one member volunteering another, a vague deadline ("by the end of next week") and a wrap-up. Only 14 lines lead to a card; the other 29 make none. The same eight cards are drafted, each from its own lines. The planted mis-hearing is unchanged: heard "next Tuesday", said "next Thursday". Playback is faster, so the recording still ends in under 40 seconds. Upload a transcript uses the same lines.
+
+**What we changed after an independent review, and why.** A reviewer who did not write the meeting checked each card against its lines and read it for naturalness.
+- The survey closed on the 9th but the data was cleaned by the 4th, before it closed. The survey now closes on Friday and the data is cleaned by Monday (the card's due date moved to Mon 7 Dec).
+- "Book the room ... next Tuesday" read as the test date. It is now "by next Tuesday", a booking deadline.
+- Two lines sounded written for the software ("I'll update the analysis plan with the two new questions by Thursday", "it's urgent"). Both now sound like people: "I'll add them by Thursday", "It's quite urgent, we can't run the test without it."
+- Small wording changes for British English and less repetition; one earlier card's check result no longer mentions 50 responses, since the meeting agrees 41 is enough.

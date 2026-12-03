@@ -112,81 +112,115 @@ window.DEMO = {
   // Meeting 3, recorded live in the demo. Each line names its speaker
   // (team assumption under Q1). "at" is when the line appears, in seconds
   // from pressing Record transcript; the meeting is played back faster than
-  // real time so it takes about half a minute.
+  // real time so it takes under 40 seconds.
+  // Meeting 3 as said in the room: 43 lines, of which only 14 lead to a card.
+  // The rest is what real meetings are made of: a recap, a decision that is
+  // not a task (closing on Friday), a suggestion nobody takes up (a focus
+  // group), a line that trails off, an aside, and the wrap-up.
   transcript: [
-    { id: 1,  at: 1.0,  time: "14:30", who: "B", text: "Okay, let's go through what's left before the survey closes." },
-    { id: 2,  at: 3.0,  time: "14:30", who: "C", text: "I'll clean the survey data by Friday, and write a short note on what I removed." },
-    { id: 3,  at: 5.2,  time: "14:31", who: "B", text: "Who can email the supervisor about the ethics amendment?" },
-    { id: 4,  at: 7.0,  time: "14:31", who: "A", text: "I can do that tomorrow, it's urgent." },
-    { id: 5,  at: 9.2,  time: "14:32", who: "E", text: "We're on 41 responses. I'll send a reminder to the course list on Thursday." },
+    { id: 1, at: 0.6, time: "14:20", who: "B", text: "Right, shall we start? Is everyone here?" },
+    { id: 2, at: 1.3, time: "14:20", who: "E", text: "Member D's just coming, they're getting a coffee." },
+    { id: 3, at: 2.1, time: "14:20", who: "D", text: "Here, sorry. Go on." },
+    { id: 4, at: 2.7, time: "14:21", who: "B", text: "Okay. Quick recap of last week first. Member A, how's the task sheet?" },
+    { id: 5, at: 3.7, time: "14:21", who: "A", text: "The tasks are written. I still need to do the ratings page, but that's this week." },
+    { id: 6, at: 4.8, time: "14:21", who: "B", text: "And Member E, how are the responses?" },
+    { id: 7, at: 5.5, time: "14:22", who: "E", text: "We're on 41 now. It was thirty-something on Friday, so it's moving, just slowly." },
+    { id: 8, at: 6.6, time: "14:22", who: "D", text: "The map's about half done. The third floor is a bit of a maze, honestly." },
+    { id: 9, at: 7.6, time: "14:23", who: "B", text: "Good. So, the data. When do we close the survey?" },
+    { id: 10, at: 8.4, time: "14:23", who: "C", text: "I'd say this Friday. If it goes past that, we won't have time to analyse anything." },
+    { id: 11, at: 9.5, time: "14:24", who: "E", text: "Could we not leave it open a bit longer? We might get to 50." },
+    { id: 12, at: 10.4, time: "14:24", who: "B", text: "I think Friday. It's what we put in the plan, and 41 is already enough to work with." },
+    { id: 13, at: 11.5, time: "14:24", who: "E", text: "Yeah, okay. Fair enough." },
+    { id: 14, at: 12.1, time: "14:25", who: "B", text: "Okay, so that's agreed. The survey closes on Friday." },
+    { id: 15, at: 12.9, time: "14:25", who: "C", text: "I'll clean the survey data over the weekend, so by Monday, and jot down what I take out." },
+    { id: 16, at: 14.0, time: "14:26", who: "B", text: "Thanks. Who can email the supervisor about the ethics amendment?" },
+    { id: 17, at: 15.0, time: "14:26", who: "A", text: "I'll do it first thing tomorrow. It's quite urgent, we can't run the test without it." },
+    { id: 18, at: 15.7, time: "14:27", who: "E", text: "I'll send one more reminder to the course list on Thursday, before it closes." },
+    { id: 19, at: 16.7, time: "14:27", who: "D", text: "Do we want to do a focus group as well? Five people, half an hour?" },
+    { id: 20, at: 17.7, time: "14:28", who: "B", text: "Hmm. Maybe. It's quite late for that." },
+    { id: 21, at: 18.4, time: "14:28", who: "C", text: "Let's see what the survey says first." },
+    { id: 22, at: 19.1, time: "14:28", who: "D", text: "Okay, fair. Just a thought." },
+    { id: 23, at: 19.7, time: "14:29", who: "B", text: "The user test, then. We need a room." },
     // Planted mis-hearing (Q4): Member A said "next Thursday". It differs from the
     // lo-fi's mis-hearings because Phase 5 uses the same testers (Q15).
-    { id: 6,  at: 11.6, time: "14:33", who: "A", text: "And I'll book the seminar room for the user test, next Tuesday." },
-    { id: 7,  at: 14.0, time: "14:34", who: "D", text: "Someone should ask the library if we can put posters up on each floor." },
-    { id: 8,  at: 16.0, time: "14:34", who: "B", text: "Member A, you know the front desk, right?" },
-    { id: 9,  at: 17.8, time: "14:35", who: "A", text: "Sort of. I'm not sure that one's me." },
-    { id: 10, at: 20.0, time: "14:35", who: "D", text: "I'll start the results section once the data is clean. Say Monday." },
-    { id: 11, at: 22.4, time: "14:36", who: "B", text: "I'll update the analysis plan with the two new questions by Thursday." },
-    { id: 12, at: 24.8, time: "14:37", who: "B", text: "And Member A is bringing cake for the library staff, obviously." },
-    { id: 13, at: 26.6, time: "14:37", who: "A", text: "Ha. Obviously." },
-    { id: 14, at: 28.6, time: "14:38", who: "B", text: "Great, that's everything. Thanks, all." }
+    { id: 24, at: 20.4, time: "14:29", who: "A", text: "And I'll book the seminar room for the user test by next Tuesday." },
+    { id: 25, at: 21.3, time: "14:30", who: "C", text: "Is that the one on the second floor, with the..." },
+    { id: 26, at: 22.1, time: "14:30", who: "A", text: "Yeah, that one." },
+    { id: 27, at: 22.6, time: "14:31", who: "D", text: "Someone should ask the library if we can put posters up on each floor." },
+    { id: 28, at: 23.6, time: "14:31", who: "B", text: "Member A, you know the people on the front desk, don't you?" },
+    { id: 29, at: 24.4, time: "14:31", who: "A", text: "Sort of. I'm not sure that one's me." },
+    { id: 30, at: 25.1, time: "14:32", who: "B", text: "Right then, we'll come back to that one." },
+    { id: 31, at: 25.7, time: "14:32", who: "D", text: "I'll start the results section once the data's clean. A first draft by the end of next week." },
+    { id: 32, at: 26.9, time: "14:33", who: "C", text: "That works. You'll have the clean file on Monday." },
+    { id: 33, at: 27.8, time: "14:33", who: "E", text: "Oh, and the analysis plan still doesn't have the two new questions in it." },
+    { id: 34, at: 28.8, time: "14:34", who: "E", text: "Member B, you wrote the plan. Could you add them?" },
+    { id: 35, at: 29.6, time: "14:34", who: "B", text: "Yeah, fine. I'll add them by Thursday." },
+    { id: 36, at: 30.7, time: "14:35", who: "A", text: "Sorry, before I forget. Is the shared folder the one Member E set up, or the new one?" },
+    { id: 37, at: 31.9, time: "14:35", who: "E", text: "The one I set up. Ignore the other one." },
+    { id: 38, at: 32.6, time: "14:36", who: "B", text: "And Member A is bringing cake for the library staff, obviously." },
+    { id: 39, at: 33.5, time: "14:36", who: "A", text: "Ha. Obviously." },
+    { id: 40, at: 34.0, time: "14:37", who: "C", text: "To be fair, they have been really helpful." },
+    { id: 41, at: 34.7, time: "14:37", who: "B", text: "Right, I think that's everything. Same time next week?" },
+    { id: 42, at: 35.6, time: "14:38", who: "D", text: "Works for me." },
+    { id: 43, at: 36.1, time: "14:38", who: "B", text: "Great. Thanks, all." }
   ],
-  meetingStart: "14:30",
-  meetingEndAt: 30.0,
+  meetingStart: "14:20",
+  meetingEndAt: 37.7,
 
   // What the drafting step "produces" from Meeting 3. Each draft appears in
   // the recording panel when the last of its source lines has been heard.
   drafts: [
     {
       id: "m3-1", producesWork: true, title: "Clean survey data", owner: "C", priority: "High",
-      reason: "due this week, and the results wait on it", due: "2026-12-04",
-      desc: "Remove incomplete responses from the survey export, then write a short note on what was removed and why.",
-      lines: [2]
+      reason: "due Monday, and the analysis waits on it", due: "2026-12-07",
+      desc: "Clean the survey export once it closes, then write a short note on what was taken out and why.",
+      lines: [15]
     },
     {
       id: "m3-2", producesWork: false, title: "Email supervisor about the ethics amendment", owner: "A", priority: "High",
       reason: "due tomorrow, and called urgent", due: "2026-12-02",
       desc: "Ask the supervisor to approve the ethics amendment for the user test.",
-      lines: [3, 4]
+      lines: [16,  17]
     },
     {
       id: "m3-3", producesWork: false, title: "Send survey reminder to the course list", owner: "E", priority: "Medium",
       reason: "due in two days", due: "2026-12-03",
-      desc: "One reminder email to the course mailing list with the survey link. 41 responses so far.",
-      lines: [5]
+      desc: "One more reminder email to the course mailing list with the survey link, before it closes on Friday. 41 responses so far.",
+      lines: [18]
     },
     {
       // The planted mis-hearing: due date should be Thu 10 Dec ("next Thursday").
       id: "m3-4", producesWork: false, title: "Book seminar room for the user test", owner: "A", priority: "Medium",
       reason: "said once, not called urgent", due: "2026-12-08",
       desc: "Book a library seminar room for the user test session.",
-      lines: [6], misheard: { field: "due", heard: "2026-12-08", said: "2026-12-10" }
+      lines: [24], misheard: { field: "due", heard: "2026-12-08", said: "2026-12-10" }
     },
     {
       // Assigned to Member A from someone else's question: the Follow up case (Q11).
       id: "m3-5", producesWork: false, title: "Ask the library about posters on each floor", owner: "A", priority: "Medium",
       reason: "no date given", due: null,
       desc: "Ask the library front desk if the team can put survey posters up on each floor.",
-      lines: [7, 8, 9]
+      lines: [27,  28,  29]
     },
     {
       id: "m3-6", producesWork: true, title: "Draft results section", owner: "D", priority: "Medium",
-      reason: "starts after the data is clean", due: "2026-12-07",
+      reason: "said \"by the end of next week\", after the data is clean", due: "2026-12-11",
       desc: "First draft of the results section, from the cleaned survey data.",
-      lines: [10]
+      lines: [31]
     },
     {
+      // Member E volunteers Member B; Member B agrees in their own words.
       id: "m3-7", producesWork: true, title: "Update analysis plan with the two new questions", owner: "B", priority: "Medium",
       reason: "due in two days", due: "2026-12-03",
       desc: "Add the two new survey questions to the analysis plan, with how each will be analysed.",
-      lines: [11]
+      lines: [33,  34,  35]
     },
     {
       // A joke drafted as a task: the Delete-inside-Edit case (Q11).
       id: "m3-8", producesWork: false, title: "Bring cake for the library staff", owner: "A", priority: "Low",
       reason: "said in passing, no date given", due: null,
       desc: "Bring a cake for the library staff.",
-      lines: [12, 13]
+      lines: [38,  39]
     }
   ],
 
@@ -199,7 +233,7 @@ window.DEMO = {
       first: { result: "missing", text: "the ratings page. The card asks for the five test tasks and a 1 to 5 ratings page. The tasks are there, but there is no ratings page." },
       after: { result: "looks", text: "the five test tasks and the ratings page are both there." }
     },
-    c1:     { first: { result: "looks", text: "the survey export shows 50 responses." } },
+    c1:     { first: { result: "looks", text: "the survey export shows the responses collected, 41, which the team agreed is enough." } },
     c2:     { first: { result: "looks", text: "a list of study spaces for every floor, with seats, sockets and noise level." } },
     c3:     { first: { result: "looks", text: "two published papers on how students choose where to study." } },
     "m3-1": { first: { result: "looks", text: "a cleaned survey file and a short note on what was removed." } },

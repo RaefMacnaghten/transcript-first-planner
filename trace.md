@@ -49,6 +49,7 @@ Requirements (slide 89): 1.1 store each task's progress; 1.2 assign people to ta
 | "Listening" indicator under the newest line | 1.6; Q6 (shows the app is still recording) |
 | Line count and card count in the two panel headings | Q6 (says what you are looking at) |
 | Transcript panel: time, speaker and words for each line, arriving live | 1.6; Q1 team note (every line names its speaker) |
+| A realistic 43-line meeting where most lines make no card (recap, a decision, a suggestion not taken up, asides) | 1.5 (the app picks tasks out of real talk and leaves chatter alone); the author's request of 3 Dec to enrich the example transcript |
 | Panel "Cards being drafted from this meeting", each draft with owner and due date | Q7 (team wording, no "AI"); s88 (teammates) "make it clear the actions being generated during meeting are the cards that you will get" |
 | "Draft" label on each drafted card | Q7 |
 | "Making cards" step after Stop | s94 "AI's role unclear" (shows that Stop makes the cards) |

@@ -219,7 +219,7 @@
 
   /* ---------------- screen 2: record transcript ---------------- */
   function meetingClock() {
-    // The scripted meeting (14:30 to about 14:38) plays back in about 30 seconds.
+    // The scripted meeting (14:20 to about 14:38) plays back in about 38 seconds.
     // The clock is interpolated between the transcript's own time stamps, so it never runs ahead of them.
     var e = state.rec.status === "recording" ? (Date.now() - state.rec.startedAt) / 1000 : (state.rec.heard ? D.meetingEndAt : 0);
     var start = toMin(D.meetingStart);
